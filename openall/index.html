@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAll – Open any file on Android</title>
+<meta name="description" content="OpenAll opens PDF, Word, Excel, PowerPoint, ZIP, video and more on Android, with free PDF tools, a document scanner and OCR. By Rienvor.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --ink:#16161d; --muted:#5d5d6b; --bg:#f6f7fb; --card:#fff; --line:#e3e5ee; --brand:#2f5bea; --brand2:#00a8f0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#ebebf2; --muted:#a3a3b3; --bg:#101015; --card:#1a1a22; --line:#2c2c38; --brand:#8aa6ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  a { color:var(--brand); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header.hero { background:linear-gradient(120deg,#2340e8,#0aa8f5); color:#fff; padding:48px 0 56px; }
+  .hero .wrap { display:flex; gap:28px; align-items:center; flex-wrap:wrap; }
+  .hero img { width:112px; height:112px; border-radius:26px; box-shadow:0 8px 24px rgba(0,0,0,.25); }
+  .hero h1 { margin:0; font-size:2.6em; line-height:1.1; }
+  .hero p { margin:.4em 0 0; font-size:1.2em; opacity:.95; }
+  .badge { display:inline-block; margin-top:16px; padding:8px 14px; border-radius:999px; background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.4); font-size:.95em; }
+  section { padding:36px 0 8px; }
+  h2 { font-size:1.45em; margin:0 0 14px; }
+  .shots { display:flex; gap:14px; overflow-x:auto; padding-bottom:12px; scroll-snap-type:x mandatory; }
+  .shots img { width:200px; height:auto; aspect-ratio:9/16; border-radius:14px; border:1px solid var(--line); flex:none; scroll-snap-align:start; background:var(--card); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
+  .card h3 { margin:0 0 6px; font-size:1.08em; }
+  .card ul { margin:0; padding-left:1.15em; }
+  .card p { margin:0; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  th, td { text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+  tr:last-child td { border-bottom:none; }
+  th { font-weight:600; }
+  .note { color:var(--muted); font-size:.95em; }
+  footer { margin-top:40px; padding:24px 0 40px; border-top:1px solid var(--line); color:var(--muted); font-size:.95em; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img src="img/icon.png" alt="OpenAll app icon">
+    <div>
+      <h1>OpenAll</h1>
+      <p>Open any file on Android. Plus free PDF tools, a document scanner and text from photos.</p>
+      <span class="badge">Coming soon on Google Play &middot; now in closed testing</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>About the app</h2>
+    <p>OpenAll is an Android app that opens the files people send you, all in one place: PDFs, Word documents, Excel sheets,
+    PowerPoint slides, photos, videos, music and ZIP files. No account is needed and your files are never uploaded; everything
+    happens on your phone. Available in English and Hindi.</p>
+    <p class="note">Package name: <code>com.openall.viewer</code> &middot; Category: Productivity &middot; Android 8.0 and newer.
+    OpenAll is currently in Google Play closed testing, which Google requires before a new app can be published to everyone.
+    It will be available publicly on Google Play once production access is approved.</p>
+  </section>
+
+  <section>
+    <h2>Screenshots</h2>
+    <div class="shots">
+      <img src="img/01-tools.webp" alt="Home screen with all file types and tools" loading="lazy">
+      <img src="img/02-scan.webp" alt="Scanning a paper document to PDF" loading="lazy">
+      <img src="img/03-ocr.webp" alt="Reading text from a photo (OCR)" loading="lazy">
+      <img src="img/04-compress.webp" alt="Compressing a PDF" loading="lazy">
+      <img src="img/05-pdf.webp" alt="Reading a PDF" loading="lazy">
+      <img src="img/06-docx.webp" alt="Opening a Word document" loading="lazy">
+      <img src="img/07-pptx.webp" alt="Opening PowerPoint slides" loading="lazy">
+      <img src="img/08-zip.webp" alt="Opening a ZIP archive" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>Features</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Open any file</h3>
+        <ul>
+          <li>PDF, including password-protected PDFs</li>
+          <li>Word, Excel, PowerPoint (new and old formats)</li>
+          <li>OpenDocument, RTF and EPUB</li>
+          <li>Photos, video and audio</li>
+          <li>ZIP, RAR, 7z, TAR and GZ archives</li>
+          <li>Text, code, CSV and JSON</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Free PDF tools</h3>
+        <ul>
+          <li>Edit PDF text, sign and fill forms</li>
+          <li>Scan paper documents to PDF</li>
+          <li>Photos to PDF, Office to PDF</li>
+          <li>Merge, split, reorder, rotate and crop pages</li>
+          <li>Compress PDF, watermark, page numbers</li>
+          <li>Add or remove a PDF password</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Text from photos (OCR)</h3>
+        <p>Read the text in a photo, screenshot or scan, in English and Hindi, then copy it or save it as a PDF or text file.</p>
+      </div>
+      <div class="card">
+        <h3>Private by design</h3>
+        <p>Works on your phone without an account. Your files are not uploaded. Results are saved to Downloads/OpenAll.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Pricing</h2>
+    <table>
+      <tr><th>Plan</th><th>Price (India)</th><th>What you get</th></tr>
+      <tr><td>Free</td><td>₹0</td><td>Every feature, with ads</td></tr>
+      <tr><td>Premium monthly</td><td>₹69 / month</td><td>Every feature, no ads</td></tr>
+      <tr><td>Premium yearly</td><td>₹499 / year</td><td>Every feature, no ads</td></tr>
+    </table>
+    <p class="note">Premium is an auto-renewing subscription sold and billed through Google Play. Prices in other countries are shown
+    in local currency on Google Play before purchase. You can cancel any time in the Google Play Store app under
+    Profile &rarr; Payments &amp; subscriptions &rarr; Subscriptions; Premium stays active until the end of the paid period.
+    Refunds follow Google Play's refund policy, and we also consider reasonable requests sent to us by email.
+    See the <a href="terms.html">Terms of Service</a> for details.</p>
+  </section>
+
+  <section>
+    <h2>Developer &amp; contact</h2>
+    <div class="card">
+      <p><strong>Rienvor</strong> (individual developer, India)<br>
+      Email: <a href="mailto:samnehra2017@gmail.com">samnehra2017@gmail.com</a><br>
+      Write to us for support, billing or refund questions.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="../">All apps</a><br>
+    &copy; 2026 Rienvor. Android and Google Play are trademarks of Google LLC.
+  </div>
+</footer>
+
+</body>
+</html>
