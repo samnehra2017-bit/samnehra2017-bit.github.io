@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puzzle Chai – Challenge</title>
+<meta property="og:title" content="Puzzle Chai challenge">
+<meta property="og:description" content="Can you beat my score? Word search with clues, IELTS vocabulary and 6 logic puzzles.">
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+       background:radial-gradient(900px 500px at 20% 0%,#5a3418 0%,transparent 60%),#1a0f08;color:#fff2d8}
+  .box{max-width:380px;margin:24px;padding:28px 24px;border-radius:26px;background:linear-gradient(160deg,#2b1a3d,#140c1c);
+       border:1px solid rgba(255,255,255,.12);text-align:center;box-shadow:0 28px 80px rgba(0,0,0,.6)}
+  h1{font-size:26px;letter-spacing:3px;margin:6px 0 2px}
+  .chai{color:#ffb347;letter-spacing:8px;font-weight:900}
+  .score{margin:18px 0;padding:14px;border-radius:16px;background:rgba(255,255,255,.06);font-weight:700}
+  .score b{color:#ffd166;font-size:20px;display:block;margin-bottom:4px}
+  a.btn{display:block;margin-top:12px;padding:14px;border-radius:30px;text-decoration:none;font-weight:900;letter-spacing:1px}
+  .go{background:linear-gradient(180deg,#4de0d0,#1e8890);color:#04202a}
+  .get{background:rgba(255,255,255,.08);color:#ffd166;border:1px solid rgba(255,209,102,.4)}
+  small{display:block;color:#a99a86;margin-top:16px;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="box">
+  <div style="font-size:44px">🧩</div>
+  <h1>PUZZLE</h1><div class="chai">CHAI ☕</div>
+  <div class="score" id="score">A friend challenged you!</div>
+  <a class="btn go" id="open" href="#">▶ OPEN IN PUZZLE CHAI</a>
+  <a class="btn get" href="https://play.google.com/store/apps/details?id=com.rienvor.puzzlechai">GET IT ON GOOGLE PLAY</a>
+  <small>Word search with clues, IELTS vocabulary and 6 logic puzzles.</small>
+</div>
+<script>
+  // Only known games and plain numbers are passed on to the app.
+  const q=new URLSearchParams(location.search);
+  const names={words:'WORDS',vocab:'VOCAB',link:'LINK',flow:'FLOW',wire:'WIRE',skid:'SKID',pixel:'PIXEL',kuro:'KURO'};
+  const g=names[q.get('g')]?q.get('g'):'words', n=k=>{const v=parseInt(q.get(k),10);return isNaN(v)?null:Math.max(0,Math.min(v,999999));};
+  const l=Math.min(Math.max(n('l')||1,1),100), s=Math.min(n('s')||0,3), m=n('m'), t=n('t');
+  const time=t!=null?Math.floor(t/60)+':'+String(t%60).padStart(2,'0'):'';
+  document.getElementById('score').innerHTML='<b>'+names[g]+' · level '+l+'</b>'+(s?'★'.repeat(s)+' ':'')+(m!=null?m+' miss'+(m===1?'':'es'):'')+(time?' · '+time:'')+'<br>Can you beat it?';
+  const params='g='+g+'&l='+l+(s?'&s='+s:'')+(m!=null?'&m='+m:'')+(t!=null?'&t='+t:'');
+  const play='https://play.google.com/store/apps/details?id=com.rienvor.puzzlechai';
+  const intent='intent://challenge?'+params+'#Intent;scheme=puzzlechai;package=com.rienvor.puzzlechai;S.browser_fallback_url='+encodeURIComponent(play)+';end';
+  const open=document.getElementById('open');
+  open.href=/Android/i.test(navigator.userAgent)?intent:play;
+  if(/Android/i.test(navigator.userAgent)) setTimeout(()=>{ location.href=intent; },300);
+</script>
+</body>
+</html>
